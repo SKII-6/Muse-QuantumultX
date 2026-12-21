@@ -5,64 +5,18 @@
 # UPDATED: 2026-12-21
 # AUTHOR: SKII-6
 
-# ==========================================
-# 1. Muse Core Services
-# ==========================================
+# > Meta
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN-SUFFIX,llamameta.net
+  - DOMAIN-SUFFIX,llama.com
 
-HOST-SUFFIX,muse.ai,PROXY
-HOST,agent.meta.ai,PROXY
-
-# ==========================================
-# 2. Muse Authentication Services
-# ==========================================
-
-HOST,auth.meta.com,PROXY
-HOST,accounts.meta.com,PROXY
-
-# ==========================================
-# 3. Muse API Services
-# ==========================================
-
-# Android static-analysis candidate
-HOST,api.muse.ai,PROXY
-
-# Muse application infrastructure
-HOST-SUFFIX,meta-agents-apps.workers.dev,PROXY
-
-# ==========================================
-# 4. Muse Content / CDN
-# ==========================================
-
-HOST-SUFFIX,ecto1usercontent.com,PROXY
-HOST-SUFFIX,metaaiusercontent.com,PROXY
-
-# ==========================================
-# 5. WebSocket / Chat Candidates
-# Web CSP evidence - iOS runtime unverified
-# ==========================================
-
-# HOST,gateway.meta.ai,PROXY
-# HOST,edge-chat-latest.meta.ai,PROXY
-# HOST,edge-chat.meta.ai,PROXY
-# HOST,shortwave.meta.ai,PROXY
-
-# ==========================================
-# 6. Meta GraphQL Candidates
-# Android evidence - shared infrastructure
-# ==========================================
-
-# HOST,b-graph.facebook.com,PROXY
-# HOST,genai-graph.facebook.com,PROXY
-# HOST,graph-www.facebook.com,PROXY
-# HOST,graph.facebook.com,PROXY
-# HOST,payments-graph.facebook.com,PROXY
-
-# ==========================================
-# 7. Firebase Candidates
-# ==========================================
-
-# HOST,fb-messaging-b8df1.firebaseio.com,PROXY
-
-# ==========================================
-# END
-# ==========================================
+# > Muse AI
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN,production.museai.com
+  - DOMAIN,connect.facebook.net
+  - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+  - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,fbcdn.net
