@@ -6,7 +6,7 @@
 # AUTHOR: SKII-6
 
 # > Meta
-  DOMAIN-SUFFIX,meta.ai
+  #DOMAIN-SUFFIX,meta.ai
   DOMAIN-SUFFIX,meta.com
   DOMAIN-SUFFIX,atmeta.com
   DOMAIN-SUFFIX,llamameta.net
