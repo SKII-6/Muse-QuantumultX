@@ -1,41 +1,68 @@
 
 # NAME: Muse
 # DESCRIPTION: Muse from Meta - Quantumult X Rules
-# VERSION: 1.0.0
+# VERSION: 1.1.0
 # UPDATED: 2026-12-21
-# AUTHOR: Custom
+# AUTHOR: SKII-6
 
 # ==========================================
-# 1. Muse Main Services
+# 1. Muse Core Services
 # ==========================================
 
 HOST-SUFFIX,muse.ai,PROXY
 HOST,agent.meta.ai,PROXY
-HOST-SUFFIX,applink.muse.ai,PROXY
-HOST-SUFFIX,auth.muse.ai,PROXY
 
 # ==========================================
-# 2. Muse Application / API Services
+# 2. Muse Authentication Services
 # ==========================================
 
-HOST-SUFFIX,ecto1usercontent.com,PROXY
+HOST,auth.meta.com,PROXY
+HOST,accounts.meta.com,PROXY
+
+# ==========================================
+# 3. Muse API Services
+# ==========================================
+
+# Android static-analysis candidate
+HOST,api.muse.ai,PROXY
+
+# Muse application infrastructure
 HOST-SUFFIX,meta-agents-apps.workers.dev,PROXY
 
 # ==========================================
-# 3. Muse Content / CDN Services
+# 4. Muse Content / CDN
 # ==========================================
 
+HOST-SUFFIX,ecto1usercontent.com,PROXY
 HOST-SUFFIX,metaaiusercontent.com,PROXY
 
 # ==========================================
-# 4. Muse Account Services
-# Optional - Shared Meta infrastructure
-# Enable only after runtime verification
+# 5. WebSocket / Chat Candidates
+# Web CSP evidence - iOS runtime unverified
 # ==========================================
 
-# HOST,auth.meta.com,PROXY
-# HOST,accounts.meta.com,PROXY
+# HOST,gateway.meta.ai,PROXY
+# HOST,edge-chat-latest.meta.ai,PROXY
+# HOST,edge-chat.meta.ai,PROXY
+# HOST,shortwave.meta.ai,PROXY
 
 # ==========================================
-# 5. Final
+# 6. Meta GraphQL Candidates
+# Android evidence - shared infrastructure
+# ==========================================
+
+# HOST,b-graph.facebook.com,PROXY
+# HOST,genai-graph.facebook.com,PROXY
+# HOST,graph-www.facebook.com,PROXY
+# HOST,graph.facebook.com,PROXY
+# HOST,payments-graph.facebook.com,PROXY
+
+# ==========================================
+# 7. Firebase Candidates
+# ==========================================
+
+# HOST,fb-messaging-b8df1.firebaseio.com,PROXY
+
+# ==========================================
+# END
 # ==========================================
